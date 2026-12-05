@@ -4,6 +4,28 @@
     <channel>
         <title>Iconic</title>
         <item>
+                    <title>Version 1.4.10</title>
+                    <link>https://icons.ahmetdedeler.com</link>
+                    <sparkle:version>3015000000</sparkle:version>
+                    <sparkle:shortVersionString>1.4.10</sparkle:shortVersionString>
+                    <pubDate>Sat, 05 Dec 2026 18:10:47 +0000</pubDate>
+                    <enclosure url="https://icons.ahmetdedeler.com/download/Iconic-1.4.10.dmg"
+                    sparkle:edSignature="t91xCCVXWRfy0G1mFJRlwVs1z0PxKjJoEtVNEqdLmKIBmC3O/go0fQR4F7oTAj2d5UWY5nnAfYI9PJhfVKdjDA==" length="7706114"
+                    type="application/octet-stream"/>
+                    <description>
+                        <![CDATA[
+                    <h2>Version 1.4.10</h2>
+                    <ul>
+                        <li>Fixed Apple system apps (Safari, Mail, Messages, Notes, Preview, Reminders, Maps, etc.) getting stuck on stock icons on macOS 27 — icons now apply on the first try and persist across Dock restarts and Iconic relaunches.</li>
+                        <li>Calendar custom icons now work before launch, while Calendar is running (with the running dot merged cleanly), after quitting, and across Dock restarts. Existing Calendar themes auto-upgrade when you click Refresh Dock.</li>
+                        <li>Fixed Safari disappearing from the app list and Dock Preview on macOS 27, and fixed a bug where relaunching Iconic could clear themed Apple app wrappers.</li>
+                        <li>Clock now explains honestly that macOS's live Clock Dock plugin overrides custom icons instead of silently reverting when clicked.</li>
+                        <li>Clicking Refresh Dock now performs a full Dock refresh (reconciling pinned Apple app tiles and clearing stale recent-app duplicates like Preview), and Apple app proxy state is now shared seamlessly between Iconic and the <code>iconic</code> CLI.</li>
+                    </ul>
+                        ]]>
+                    </description>
+                </item>
+        <item>
                     <title>Version 1.4.9</title>
                     <link>https://icons.ahmetdedeler.com</link>
                     <sparkle:version>3014900000</sparkle:version>
