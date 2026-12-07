@@ -4,6 +4,29 @@
     <channel>
         <title>Iconic</title>
         <item>
+                    <title>Version 1.4.11</title>
+                    <link>https://icons.ahmetdedeler.com</link>
+                    <sparkle:version>3015100000</sparkle:version>
+                    <sparkle:shortVersionString>1.4.11</sparkle:shortVersionString>
+                    <pubDate>Mon, 07 Dec 2026 08:08:16 +0000</pubDate>
+                    <enclosure url="https://icons.ahmetdedeler.com/download/Iconic-1.4.11.dmg"
+                    sparkle:edSignature="iJi7AD2JUKKlez2o1Re62eVxuMR4pAXenk2fiizGXLQRe2K+qIZoQf4Ewl8TGD97IvUbiVepZYq47gWENVFfDg==" length="8437514"
+                    type="application/octet-stream"/>
+                    <description>
+                        <![CDATA[
+                    <h2>Version 1.4.11</h2>
+                    <ul>
+                        <li>Zero duplicate Dock icons for Apple apps (Calendar, Preview, Safari, Notes, System Settings, Music, Clock) plus Finder, Trash, Arc, and Warp via a lightweight headless background agent that stays active with no Dock or menu bar icon even after quitting Iconic</li>
+                        <li>Automatic migration of existing 1.4.10 Apple app wrappers back to their real Dock tiles on first launch</li>
+                        <li>Live Calendar dates: custom Calendar icons now automatically display today's date and refresh at midnight and on wake</li>
+                        <li>Search any keyword across the 30,000+ icon catalog right inside any app's detail view, or paste an icon link or copied image directly (including Copy Link URLs from icons.ahmetdedeler.com)</li>
+                        <li>Non-blocking Accessibility prompt and live status check so quit Apple apps and Trash stay themed in the Dock</li>
+                        <li>CLI upgrades: symlinked `/usr/local/bin/iconic` auto-updates with Iconic, `iconic agent` controls, `iconic update`, and clearer warnings</li>
+                    </ul>
+                        ]]>
+                    </description>
+                </item>
+        <item>
                     <title>Version 1.4.10</title>
                     <link>https://icons.ahmetdedeler.com</link>
                     <sparkle:version>3015000000</sparkle:version>
