@@ -4,6 +4,27 @@
     <channel>
         <title>Iconic</title>
         <item>
+                    <title>Version 1.4.12</title>
+                    <link>https://icons.ahmetdedeler.com</link>
+                    <sparkle:version>3015200000</sparkle:version>
+                    <sparkle:shortVersionString>1.4.12</sparkle:shortVersionString>
+                    <pubDate>Mon, 07 Dec 2026 11:56:33 +0000</pubDate>
+                    <enclosure url="https://icons.ahmetdedeler.com/download/Iconic-1.4.12.dmg"
+                    sparkle:edSignature="vBcOI42YxrqnMVAJNNA8PcI3xBz13EaaljKfUvTGnQqkhN32W2WX1ybt0AQLM85AnybFltq70yk258NFKF4pAg==" length="8488411"
+                    type="application/octet-stream"/>
+                    <description>
+                        <![CDATA[
+                    <h2>Version 1.4.12</h2>
+                    <ul>
+                        <li>Lower background CPU and disk I/O: Dock overlay hover tracking now watches only the active Dock edge, caches Dock tile metadata, and skips redundant badge layouts</li>
+                        <li>Automatic storage cleanup: safely prunes orphaned cache files on launch and compacts/deduplicates icon history to crisp 512px PNGs, cutting disk usage by up to 90%</li>
+                        <li>Faster icon applies, restores, and Light/Dark switches via ImageIO PNG encoding, cached squircle masks, direct cached-file restores, and background persistence</li>
+                        <li>Automatic log rotation keeps `audit.log` and `agent.log` bounded under 1 MB with zero lost log output</li>
+                    </ul>
+                        ]]>
+                    </description>
+                </item>
+        <item>
                     <title>Version 1.4.11</title>
                     <link>https://icons.ahmetdedeler.com</link>
                     <sparkle:version>3015100000</sparkle:version>
