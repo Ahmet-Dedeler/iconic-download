@@ -4,6 +4,27 @@
     <channel>
         <title>Iconic</title>
         <item>
+                    <title>Version 1.4.13</title>
+                    <link>https://icons.ahmetdedeler.com</link>
+                    <sparkle:version>3015300000</sparkle:version>
+                    <sparkle:shortVersionString>1.4.13</sparkle:shortVersionString>
+                    <pubDate>Mon, 07 Dec 2026 14:28:57 +0000</pubDate>
+                    <enclosure url="https://icons.ahmetdedeler.com/download/Iconic-1.4.13.dmg"
+                    sparkle:edSignature="R7EIy5Xl+MGS3VvfT60kRbFwW9IZxnDnaNHTT9bcmQ9/kU8RL5C0KYRE9C50/UF/jkEV7a9dlTOmYL+Y1elfBA==" length="8496678"
+                    type="application/octet-stream"/>
+                    <description>
+                        <![CDATA[
+                    <h2>Version 1.4.13</h2>
+                    <ul>
+                        <li>Fixed a duplicate bouncing Iconic icon in the Dock when the background agent starts</li>
+                        <li>Fixed the floating Enable Accessibility card disappearing when clicked so quit Apple apps (like Calendar) stay themed cleanly, and improved its contrast over bright icons</li>
+                        <li>Fixed oversized full-bleed catalog icons (such as square Finder icons) automatically scaling to macOS's 824px squircle Dock footprint</li>
+                        <li>Fixed a LaunchAgent restart race during app updates and batch applies so background theming stays reliable across restarts</li>
+                    </ul>
+                        ]]>
+                    </description>
+                </item>
+        <item>
                     <title>Version 1.4.12</title>
                     <link>https://icons.ahmetdedeler.com</link>
                     <sparkle:version>3015200000</sparkle:version>
