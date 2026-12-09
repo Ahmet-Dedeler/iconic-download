@@ -4,6 +4,27 @@
     <channel>
         <title>Iconic</title>
         <item>
+                    <title>Version 1.4.14</title>
+                    <link>https://icons.ahmetdedeler.com</link>
+                    <sparkle:version>3015400000</sparkle:version>
+                    <sparkle:shortVersionString>1.4.14</sparkle:shortVersionString>
+                    <pubDate>Wed, 09 Dec 2026 05:54:26 +0000</pubDate>
+                    <enclosure url="https://icons.ahmetdedeler.com/download/Iconic-1.4.14.dmg"
+                    sparkle:edSignature="UlGUM+VdP26T93eS4W5Sj9HmPijNZbWC7AMt13uztX3gH0vu67nKypNsLey+Nu0Ruvpj2QJZ4t6fXIRJBBYUCw==" length="10559413"
+                    type="application/octet-stream"/>
+                    <description>
+                        <![CDATA[
+                    <h2>Version 1.4.14</h2>
+                    <ul>
+                        <li>Fixed Iconic refusing to reopen after you quit it ("The application Iconic is not open anymore") while the background agent was running</li>
+                        <li>Icons now switch with Light and Dark Mode more reliably while Iconic is closed</li>
+                        <li>Stopping the background agent in Settings now stays off after a restart</li>
+                        <li>Your existing Accessibility permission keeps working, with no new prompt</li>
+                    </ul>
+                        ]]>
+                    </description>
+                </item>
+        <item>
                     <title>Version 1.4.13</title>
                     <link>https://icons.ahmetdedeler.com</link>
                     <sparkle:version>3015300000</sparkle:version>
