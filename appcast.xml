@@ -4,6 +4,27 @@
     <channel>
         <title>Iconic</title>
         <item>
+                    <title>Version 1.4.15</title>
+                    <link>https://icons.ahmetdedeler.com</link>
+                    <sparkle:version>3015500000</sparkle:version>
+                    <sparkle:shortVersionString>1.4.15</sparkle:shortVersionString>
+                    <pubDate>Thu, 10 Dec 2026 06:53:02 +0000</pubDate>
+                    <enclosure url="https://icons.ahmetdedeler.com/download/Iconic-1.4.15.dmg"
+                    sparkle:edSignature="jwo/wT8IAmG9i1qD4d4LzmWBnyF7VQAWt9ne9/l71NH5SMmWhUSC/ZKkMtXzzwGIeOiEDCeI0Aqtv9drb1adBg==" length="10643858"
+                    type="application/octet-stream"/>
+                    <description>
+                        <![CDATA[
+                    <h2>Version 1.4.15</h2>
+                    <ul>
+                        <li>Instant icon refreshes on macOS 26 and 27 with no Dock or Finder restarts and no screen flash</li>
+                        <li>Minimized windows, Apple Mail unread badges, and runtime Dock icons now stay intact when applying or switching icons</li>
+                        <li>Preserves all macOS icon styles (Regular, Clear, and Tinted, including custom tint colors) during refreshes</li>
+                        <li>Fixed "Switch Icons with Dark Mode" turned off so locked icons stay on their chosen Light or Dark variant across restarts and reboots</li>
+                    </ul>
+                        ]]>
+                    </description>
+                </item>
+        <item>
                     <title>Version 1.4.14</title>
                     <link>https://icons.ahmetdedeler.com</link>
                     <sparkle:version>3015400000</sparkle:version>
